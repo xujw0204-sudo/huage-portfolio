@@ -21,7 +21,6 @@ const lightboxClose = lightbox.querySelector(".lightbox-close");
 const lightboxPrev = lightbox.querySelector(".lightbox-prev");
 const lightboxNext = lightbox.querySelector(".lightbox-next");
 const lightboxCount = lightbox.querySelector(".lightbox-count");
-const lightboxNote = lightbox.querySelector(".lightbox-note");
 const triggers = [...document.querySelectorAll(".image-trigger:not(.lowres)")];
 let activeIndex = 0;
 let lastFocus = null;
@@ -31,10 +30,6 @@ const showImage = () => {
   lightboxImage.src = image.currentSrc || image.src;
   lightboxImage.alt = image.alt;
   lightboxCount.textContent = `${activeIndex + 1} / ${triggers.length}`;
-  const archive = triggers[activeIndex].classList.contains("archive-shot");
-  if (lightboxNote) {
-    lightboxNote.hidden = !archive;
-  }
 };
 
 const openLightbox = (trigger) => {
