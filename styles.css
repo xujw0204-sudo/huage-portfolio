@@ -319,10 +319,7 @@ a { color: inherit; }
 }
 
 .shot {
-  display: grid;
-  grid-template-columns: 76px minmax(0, 1fr);
-  gap: 6px 22px;
-  align-items: start;
+  display: block;
   padding: 16px 0;
   border-top: 1px solid rgba(28, 59, 46, 0.28);
 }
@@ -346,7 +343,6 @@ a { color: inherit; }
 .shot-head b { font-size: 17px; font-weight: 500; }
 
 .shot-fields {
-  grid-column: 2;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 4px 28px;
@@ -954,9 +950,7 @@ a.frame { color: inherit; text-decoration: none; }
 
   .rail img { width: 18mm !important; height: 24mm !important; }
 
-  .shot { grid-template-columns: 16mm minmax(0, 1fr); }
-
-  .shot .bare, .shot img { width: 16mm !important; height: auto !important; }
+  .shot { display: block; }
 
   .shot-fields, .split, .notes div { grid-template-columns: 1fr; }
 
