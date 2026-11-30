@@ -31,14 +31,14 @@
           <svg class="spark spark-b" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.2l1.7 7.1L21 12l-7.3 1.7L12 22.8l-1.7-9.1L3 12l7.3-3.7z"/></svg>
           <svg class="spark spark-c" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.2l1.7 7.1L21 12l-7.3 1.7L12 22.8l-1.7-9.1L3 12l7.3-3.7z"/></svg>
           <i class="swatch" aria-hidden="true"></i>
-          <figure class="frame frame-a">
-            <img src="assets/cover-7667918943398546751.jpg" width="360" height="640" alt="作品画面：登顶峨眉山视频封面裁切，不是个人肖像">
-            <figcaption>作品画面</figcaption>
-          </figure>
-          <figure class="frame frame-b">
-            <img src="assets/cover-7694579869144861978.jpg" width="360" height="640" alt="作品画面：握力PK视频封面裁切，不是个人肖像">
-            <figcaption>作品画面</figcaption>
-          </figure>
+          <a class="frame frame-a" href="#emei">
+            <img src="assets/cover-7667918943398546751.jpg" width="360" height="640" alt="作品画面：登顶峨眉山。点此滚到这一集">
+            <span class="mark">作品画面</span>
+          </a>
+          <a class="frame frame-b" href="#grip">
+            <img src="assets/cover-7694579869144861978.jpg" width="360" height="640" alt="作品画面：握力PK。点此滚到这一条">
+            <span class="mark">作品画面</span>
+          </a>
         </div>
       </div>
     </section>
@@ -51,9 +51,10 @@
         <p class="hello-role">短视频内容编导</p>
         <p>我是许佳威。服务过抖音健身IP「健身华哥」和汽车摄影IP「小商的拍车日记」，从选题、文案、分镜做到拍摄执行、复盘和带货。</p>
         <p class="quiet">23岁｜计算机科学与技术本科｜2025.06毕业。意向城市杭州。</p>
-        <div class="pills">
-          <span class="pill">健身华哥 · 150条 · 2026.03—2026.10</span>
-          <span class="pill pill-clay">小商 · 参与60条 · 2025.07—2026.02</span>
+        <div class="pills filters" role="group" aria-label="按内容线筛选案例">
+          <button class="pill is-on" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="pill" type="button" data-filter="huage" aria-pressed="false">健身华哥 · 150条 · 2026.03—2026.10</button>
+          <button class="pill pill-clay" type="button" data-filter="xiaoshang" aria-pressed="false">小商 · 参与60条 · 2025.07—2026.02</button>
         </div>
       </div>
       <aside class="hello-card">
@@ -62,7 +63,7 @@
       </aside>
     </section>
 
-    <article class="case-one" id="grip">
+    <article class="case-one reveal" id="grip" data-line="huage">
       <div class="case-visual">
         <i class="case-block" aria-hidden="true"></i>
         <svg class="spark spark-d" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.2l1.7 7.1L21 12l-7.3 1.7L12 22.8l-1.7-9.1L3 12l7.3-3.7z"/></svg>
@@ -83,21 +84,21 @@
     </article>
 
     <nav class="rail" aria-label="其他代表作">
-      <a href="#emei">
+      <a href="#emei" data-line="huage">
         <img src="assets/cover-7667918943398546751.jpg" width="360" height="640" alt="挑战带良子登顶峨眉山视频封面">
         <span><strong>登顶峨眉山</strong><small>约87.1万点赞 · 59.3万分享</small></span>
       </a>
-      <a href="#ford">
+      <a href="#ford" data-line="xiaoshang">
         <img src="assets/car/ford-gt.jpg" width="644" height="1400" alt="福特GT发布页截图">
         <span><strong>福特GT</strong><small>约94.5万点赞 · 19万分享</small></span>
       </a>
-      <a href="#audi">
+      <a href="#audi" data-line="xiaoshang">
         <img src="assets/car/audi-a5l.jpg" width="644" height="1400" alt="奥迪A5L发布页截图">
         <span><strong>奥迪A5L雨夜</strong><small>约180.9万点赞 · 67.8万分享</small></span>
       </a>
     </nav>
 
-    <section class="line" id="huage">
+    <section class="line reveal" id="huage" data-line="huage">
       <p class="kicker">健身华哥 · 2026.03—2026.10</p>
       <h2>把挑战和人物拍成连续内容。</h2>
       <p class="prose">上海偲翼文化传媒有限公司｜编导。服务「健身华哥」大号（粉丝约723.9万）及直播小号「华哥健身上海（百日直播号）」。任职期间负责两个账号共150条作品，覆盖选题、文案、拍摄执行与数据复盘。</p>
@@ -191,7 +192,7 @@
       </article>
     </section>
 
-    <section class="line" id="xiaoshang">
+    <section class="line reveal" id="xiaoshang" data-line="xiaoshang">
       <p class="kicker">小商的拍车日记 · 2025.07—2026.02</p>
       <h2>一台稀有车，一场雨夜商单，都先写成能拍的过程。</h2>
       <p class="prose">北京右后方传媒工作室｜内容编导兼剪辑。服务抖音汽车摄影IP「小商的拍车日记」（粉丝约509万）。任职期间参与60条作品制作，主要负责前期内容策划与文案分镜。结合竞品、评论与车型资料判断选题，制定基础拍摄方案并参与现场拍摄，使用剪映专业版完成10余条完整成片剪辑，并负责其他内容的审片、修改反馈与成片确认。</p>
@@ -232,7 +233,7 @@
         <p class="script-note">原表标题是「雨夜偶遇不到24万的全新奥迪A5L｜分镜头脚本」。账号为小商的拍车日记，视频文件名是下载(12).mp4。主题是获得拍摄许可后，用灯光、内饰和价格做感性与理性种草。框架为：雨夜发现，追车获许可，车型价格，外观灯光，内饰体验，互动提问，雨夜成片。</p>
         <p class="script-note">存档原图只有641×1400像素。整表拉大后字会糊，所以下面按镜头改成文字，不是把原图放大。画面小图是从原表裁出的截帧，约54像素宽，低清，不能当作高清剧照。截帧里的字幕像素认不清，不另抄。第7镜末句和第11镜的拉丁字母只是低清字形的疑读，标为待核，没有改写成别的词。原表第4镜结束于00:23，第5镜从00:27起，中间没有另写一镜。</p>
         <div class="shot">
-          <button class="bare image-trigger" type="button" aria-label="放大查看第1镜原表截帧"><img src="assets/car/shots/01.png" width="54" height="50" alt="第1镜原表截帧，分辨率很低"></button>
+          <span class="bare lowres"><img src="assets/car/shots/01.png" width="54" height="50" alt="第1镜原表截帧，分辨率很低"></span>
           <p class="shot-head"><span class="shot-no">01</span><b>雨夜远景／跟车</b><span class="aside-num">00:00—00:03，3秒</span></p>
           <div class="shot-fields">
             <p><span class="tag">画面</span>湿路反光中出现车辆尾部，先交代雨夜环境。</p>
@@ -242,7 +243,7 @@
           </div>
         </div>
         <div class="shot">
-          <button class="bare image-trigger" type="button" aria-label="放大查看第2镜原表截帧"><img src="assets/car/shots/02.png" width="54" height="49" alt="第2镜原表截帧，分辨率很低"></button>
+          <span class="bare lowres"><img src="assets/car/shots/02.png" width="54" height="49" alt="第2镜原表截帧，分辨率很低"></span>
           <p class="shot-head"><span class="shot-no">02</span><b>中景／手持追拍</b><span class="aside-num">00:03—00:09，6秒</span></p>
           <div class="shot-fields">
             <p><span class="tag">画面</span>创作者边追车边快速靠近，保持紧张感。</p>
@@ -252,7 +253,7 @@
           </div>
         </div>
         <div class="shot">
-          <button class="bare image-trigger" type="button" aria-label="放大查看第3镜原表截帧"><img src="assets/car/shots/03.png" width="54" height="47" alt="第3镜原表截帧，分辨率很低"></button>
+          <span class="bare lowres"><img src="assets/car/shots/03.png" width="54" height="47" alt="第3镜原表截帧，分辨率很低"></span>
           <p class="shot-head"><span class="shot-no">03</span><b>中近景／边走边拍</b><span class="aside-num">00:09—00:12，3秒</span></p>
           <div class="shot-fields">
             <p><span class="tag">画面</span>镜头跟随创作者穿过雨夜街景。</p>
@@ -262,7 +263,7 @@
           </div>
         </div>
         <div class="shot">
-          <button class="bare image-trigger" type="button" aria-label="放大查看第4镜原表截帧"><img src="assets/car/shots/04.png" width="54" height="49" alt="第4镜原表截帧，分辨率很低"></button>
+          <span class="bare lowres"><img src="assets/car/shots/04.png" width="54" height="49" alt="第4镜原表截帧，分辨率很低"></span>
           <p class="shot-head"><span class="shot-no">04</span><b>中景／正反打</b><span class="aside-num">00:12—00:23，11秒</span></p>
           <div class="shot-fields">
             <p><span class="tag">画面</span>创作者与工作人员在车旁沟通拍摄。</p>
@@ -272,7 +273,7 @@
           </div>
         </div>
         <div class="shot">
-          <button class="bare image-trigger" type="button" aria-label="放大查看第5镜原表截帧"><img src="assets/car/shots/05.png" width="54" height="49" alt="第5镜原表截帧，分辨率很低"></button>
+          <span class="bare lowres"><img src="assets/car/shots/05.png" width="54" height="49" alt="第5镜原表截帧，分辨率很低"></span>
           <p class="shot-head"><span class="shot-no">05</span><b>大全景／环绕</b><span class="aside-num">00:27—00:47，20秒</span></p>
           <div class="shot-fields">
             <p><span class="tag">画面</span>车头正面和车身比例完整出现。</p>
@@ -282,7 +283,7 @@
           </div>
         </div>
         <div class="shot">
-          <button class="bare image-trigger" type="button" aria-label="放大查看第6镜原表截帧"><img src="assets/car/shots/06.png" width="54" height="49" alt="第6镜原表截帧，分辨率很低"></button>
+          <span class="bare lowres"><img src="assets/car/shots/06.png" width="54" height="49" alt="第6镜原表截帧，分辨率很低"></span>
           <p class="shot-head"><span class="shot-no">06</span><b>车头特写／慢推</b><span class="aside-num">00:47—00:58，11秒</span></p>
           <div class="shot-fields">
             <p><span class="tag">画面</span>中网、发光LOGO和日行灯逐层亮起。</p>
@@ -292,7 +293,7 @@
           </div>
         </div>
         <div class="shot">
-          <button class="bare image-trigger" type="button" aria-label="放大查看第7镜原表截帧"><img src="assets/car/shots/07.png" width="54" height="49" alt="第7镜原表截帧，分辨率很低"></button>
+          <span class="bare lowres"><img src="assets/car/shots/07.png" width="54" height="49" alt="第7镜原表截帧，分辨率很低"></span>
           <p class="shot-head"><span class="shot-no">07</span><b>近景／细节切换</b><span class="aside-num">00:58—01:09，11秒</span></p>
           <div class="shot-fields">
             <p><span class="tag">画面</span>日行灯图案变化。接车侧线条。</p>
@@ -302,7 +303,7 @@
           </div>
         </div>
         <div class="shot">
-          <button class="bare image-trigger" type="button" aria-label="放大查看第8镜原表截帧"><img src="assets/car/shots/08.png" width="54" height="48" alt="第8镜原表截帧，分辨率很低"></button>
+          <span class="bare lowres"><img src="assets/car/shots/08.png" width="54" height="48" alt="第8镜原表截帧，分辨率很低"></span>
           <p class="shot-head"><span class="shot-no">08</span><b>中远景／侧向移动</b><span class="aside-num">01:10—01:20，10秒</span></p>
           <div class="shot-fields">
             <p><span class="tag">画面</span>镜头沿车侧移动。突出车身尺寸和姿态。</p>
@@ -312,7 +313,7 @@
           </div>
         </div>
         <div class="shot">
-          <button class="bare image-trigger" type="button" aria-label="放大查看第9镜原表截帧"><img src="assets/car/shots/09.png" width="54" height="49" alt="第9镜原表截帧，分辨率很低"></button>
+          <span class="bare lowres"><img src="assets/car/shots/09.png" width="54" height="49" alt="第9镜原表截帧，分辨率很低"></span>
           <p class="shot-head"><span class="shot-no">09</span><b>车内广角／前后环拍</b><span class="aside-num">01:20—01:30，10秒</span></p>
           <div class="shot-fields">
             <p><span class="tag">画面</span>白色内饰、门板和天窗氛围灯形成完整空间。</p>
@@ -322,7 +323,7 @@
           </div>
         </div>
         <div class="shot">
-          <button class="bare image-trigger" type="button" aria-label="放大查看第10镜原表截帧"><img src="assets/car/shots/10.png" width="54" height="48" alt="第10镜原表截帧，分辨率很低"></button>
+          <span class="bare lowres"><img src="assets/car/shots/10.png" width="54" height="48" alt="第10镜原表截帧，分辨率很低"></span>
           <p class="shot-head"><span class="shot-no">10</span><b>局部特写／慢扫</b><span class="aside-num">01:30—01:45，15秒</span></p>
           <div class="shot-fields">
             <p><span class="tag">画面</span>拍门板、天窗和后排氛围灯的亮度与延伸。</p>
@@ -332,7 +333,7 @@
           </div>
         </div>
         <div class="shot">
-          <button class="bare image-trigger" type="button" aria-label="放大查看第11镜原表截帧"><img src="assets/car/shots/11.png" width="54" height="49" alt="第11镜原表截帧，分辨率很低"></button>
+          <span class="bare lowres"><img src="assets/car/shots/11.png" width="54" height="49" alt="第11镜原表截帧，分辨率很低"></span>
           <p class="shot-head"><span class="shot-no">11</span><b>近景／操作特写</b><span class="aside-num">01:45—01:58，13秒</span></p>
           <div class="shot-fields">
             <p><span class="tag">画面</span>对着屏幕和车窗演示语音助手控制。</p>
@@ -342,7 +343,7 @@
           </div>
         </div>
         <div class="shot">
-          <button class="bare image-trigger" type="button" aria-label="放大查看第12镜原表截帧"><img src="assets/car/shots/12.png" width="54" height="49" alt="第12镜原表截帧，分辨率很低"></button>
+          <span class="bare lowres"><img src="assets/car/shots/12.png" width="54" height="49" alt="第12镜原表截帧，分辨率很低"></span>
           <p class="shot-head"><span class="shot-no">12</span><b>中景／人车同框</b><span class="aside-num">02:00—02:07，7秒</span></p>
           <div class="shot-fields">
             <p><span class="tag">画面</span>创作者站在车旁，保留白色内饰和外观。</p>
@@ -352,7 +353,7 @@
           </div>
         </div>
         <div class="shot">
-          <button class="bare image-trigger" type="button" aria-label="放大查看第13镜原表截帧"><img src="assets/car/shots/13.png" width="54" height="49" alt="第13镜原表截帧，分辨率很低"></button>
+          <span class="bare lowres"><img src="assets/car/shots/13.png" width="54" height="49" alt="第13镜原表截帧，分辨率很低"></span>
           <p class="shot-head"><span class="shot-no">13</span><b>成片蒙太奇／快慢结合</b><span class="aside-num">02:07—02:35，28秒</span></p>
           <div class="shot-fields">
             <p><span class="tag">画面</span>暴雨、车灯、湿地反光与车辆成片连续展示。</p>
@@ -475,6 +476,7 @@
     <button class="lightbox-next" type="button" aria-label="下一张">下一张</button>
     <img src="" alt="">
     <p class="lightbox-count" aria-live="polite"></p>
+    <p class="lightbox-note" hidden>这是641×1400像素的存档原图，放大后仍是低清。</p>
   </div>
   <script src="script.js"></script>
 </body>
